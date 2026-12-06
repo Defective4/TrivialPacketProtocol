@@ -1,3 +1,6 @@
+# This repo was moved
+You can now find it at [Codeberg](https://codeberg.org/Defective/TrivialPacketProtocol).  
+This repo will be removed from GitHub soon.  
 # Trivial Packet Protocol
 [About](#about) | [Installation](#installation) | [Usage](#usage)
 
